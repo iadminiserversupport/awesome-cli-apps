@@ -51,6 +51,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
   - [Theming and Customization](#theming-and-customization)
   - [Shell Utilities](#shell-utilities)
   - [System Interaction Utilities](#system-interaction-utilities)
+* serverchecks - Lightweight CLI utility for quick Linux server health, load, memory, and disk checks.
   - [Markdown](#markdown)
   - [Security](#security)
   - [Math](#math)
